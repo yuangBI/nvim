@@ -10,16 +10,6 @@ Minimal Neovim config with vim-plug + coc.nvim, tuned for Python and Bash.
 Optional tools:
 - shellcheck (Bash diagnostics, used by coc-sh)
 
-## Install
-1) Clone into your config dir:
-```
-git clone <YOUR_REPO_URL> ~/.config/nvim
-```
-
-2) Start Neovim:
-```
-nvim
-```
 
 vim-plug bootstraps automatically and runs PlugInstall on first launch.
 
